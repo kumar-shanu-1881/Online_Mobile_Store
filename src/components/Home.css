@@ -1,0 +1,193 @@
+/* Home.css */
+.container {
+    padding: 20px;
+    max-width:100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  /* Header Styles */
+  .header {
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: hsl(79, 100%, 53%);
+    border-bottom: 1px solid #ddd;
+    
+  }
+  
+  .header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .header ul li {
+    margin: 0 10px;
+  }
+  
+  .header ul li img {
+    height: 65px; /* Adjust logo size as needed */
+    border-radius:20px;
+  }
+  .header ul li input{
+    height: 50px;
+    border-radius:15px;
+    width: 900px;
+    margin-right: 40px;
+    margin-left: 40px;
+    font-size: large;
+    font-display:initial;
+    text-align: center;
+  }
+  
+  .header ul li .button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .header ul li .button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+    background-image: url('images/mobiles.png');
+    padding: 50px 20px;
+    margin-bottom: 40px;
+    align-content: center;
+  }
+  
+  .hero-section h1 {
+    background: rgba(128, 0, 128, 0.6);
+    border-radius: 20px;
+    color: rgb(0, 247, 247);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .hero-section p {
+    background: rgba(0,150, 200, 0.6);;
+    color: rgb(96, 254, 101);
+    border-radius: 20px;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+  }
+  
+  /* Featured Products Section */
+  .featured-products {
+    margin-bottom: 40px;
+  }
+  
+  .featured-products h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .product-card {
+    background-color: #dad5d5;
+    border: 1px solid #121212;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 2px 2px 5px gray inset ;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(3, 3, 3, 0.1) outset;
+  }
+  
+  .product-card img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .product-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .product-card p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+  }
+  
+  .button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Promotions Section */
+  .promotions {
+    margin-bottom: 40px;
+  }
+  
+  .promotions h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .promo-banner {
+    background-image: url('images/mobiles.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .promo-banner img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .promo-banner p {
+    background-color: aqua;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  
+  /* Call to Action Section */
+  .cta-section {
+    background-image: url('images/smartphones.webp');
+    background-color: #f4f4f4;
+    padding: 50px 20px;
+    margin-bottom: 40px;
+  }
+  
+  .cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .cta-section p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+  }

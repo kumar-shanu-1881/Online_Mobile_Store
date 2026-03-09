@@ -1,0 +1,124 @@
+/* Shop.css */
+.shop-container {
+    padding: 20px;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    background-image: url("images/flag.png");
+    background-attachment: fixed;
+    background-size: cover;
+  }
+  
+  .shop-header {
+    background-color: rgba(250, 25, 254 ,0.7);
+    margin-bottom: 40px;
+    border-radius: 20px;
+  }
+  
+  .shop-header h1 {
+    color: blanchedalmond;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .shop-header p {
+    color: blanchedalmond;
+    font-size: 1.2rem;
+    /* color: #666; */
+  }
+  
+  .filters {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+  }
+  
+  .search-bar input {
+    width: 300px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .filter-options {
+    display: flex;
+    gap: 20px;
+    
+  }
+  
+  .filter-options label {
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .filter-options select {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-left: 10px;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .product-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product-card img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .product-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .product-card p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .product-card .category {
+    font-size: 0.9rem;
+    color: #666;
+  }
+  
+  .product-card .view-details {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .product-card .view-details:hover {
+    background-color: #0056b3;
+  }
+  
+  .no-results {
+    font-size: 1.2rem;
+    color: #666;
+    grid-column: 1 / -1;
+  }
